@@ -1,0 +1,8 @@
+# Bash/Python scripts must stay LF so they work inside WSL after a Windows clone
+*.sh  text eol=lf
+*.py  text eol=lf
+*.json text eol=lf
+*.md  text eol=lf
+
+# Windows batch launcher stays CRLF
+*.bat text eol=crlf
