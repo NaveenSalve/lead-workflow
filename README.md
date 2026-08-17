@@ -119,6 +119,10 @@ The scraper runs with `-c 4 -pages-per-browser 4 -browser-pool-size 2 -exit-on-i
 
 This tool only collects **publicly listed business-level information** for research. It does **not** scrape personal phones/emails, bypass CAPTCHAs, evade proxies, or send messages. Verify the data source's terms and applicable privacy/telecom rules before any commercial outreach.
 
+## License
+
+This project is licensed under the [MIT License](LICENSE). Copyright (c) 2026 NaveenSalve.
+
 ## Credits
 
 Powered by [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) (MIT licensed). Please star/support the original project.
