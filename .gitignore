@@ -1,0 +1,14 @@
+# Scraped output (CSV + Excel) lives here
+data/
+*.csv
+*.xlsx
+
+# Scraper binary is built separately - never commit it
+google-maps-scraper/
+google-maps-scraper
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

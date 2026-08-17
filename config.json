@@ -1,0 +1,43 @@
+{
+  "scraper_binary": "../google-maps-scraper/google-maps-scraper",
+  "daily_target": 500,
+  "language": "en",
+  "niches": [
+    "dental clinic",
+    "medical clinic",
+    "salon",
+    "gym",
+    "coaching institute",
+    "restaurant",
+    "hotel",
+    "real estate agency",
+    "interior designer",
+    "manufacturer",
+    "exporter",
+    "travel agency"
+  ],
+  "cities": [
+    "Delhi",
+    "Mumbai",
+    "Bengaluru",
+    "Hyderabad",
+    "Chennai",
+    "Pune",
+    "Kolkata",
+    "Ahmedabad",
+    "Jaipur",
+    "Lucknow",
+    "Indore",
+    "Surat",
+    "Chandigarh",
+    "Kochi",
+    "Nagpur"
+  ],
+  "exclude_closed": true,
+  "only_india": true,
+  "only_missing_website": true,
+  "keep_personal_email_domains": false,
+  "generic_email_prefixes": ["info", "contact", "hello", "support", "sales", "office", "admin", "enquiry", "enquiries", "marketing", "booking", "reservations"],
+  "personal_email_domains": ["gmail.com", "yahoo.com", "hotmail.com", "outlook.com", "rediffmail.com", "icloud.com"]
+}
+
